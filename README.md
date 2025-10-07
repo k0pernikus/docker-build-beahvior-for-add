@@ -4,7 +4,10 @@ ADD {remote_url} is not added if url does not contain file ending
 
 ## Example
 
-These link point to the same file:
+These link point (as of this writing) to the same file:
+
+-  https://pecl.php.net/get/amqp
+- https://pecl.php.net/get/amqp-2.1.2.tgz
 
 ```bash
 curl -I https://pecl.php.net/get/amqp-2.1.2.tgz && curl -I  https://pecl.php.net/get/amqp
@@ -41,7 +44,7 @@ yet only
 ADD https://pecl.php.net/get/amqp-2.1.2.tgz /download/direct/
 ```
 
-will be added, this won't:
+will be added while this won't be added:
 
 ```dockerfile
 ADD https://pecl.php.net/get/amqp /download/file-header
@@ -380,4 +383,5 @@ Docker version 28.5.0, build 887030f
 #14 exporting layers 0.1s done
 #14 writing image sha256:ca965c4e6573f290afb59a637da72d796605ef270ee7add4eb3f7565df2f5dfd done
 #14 DONE 0.1s
+
 ```
