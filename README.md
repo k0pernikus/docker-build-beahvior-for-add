@@ -2,6 +2,8 @@
 
 ADD {remote_url} is not added if url does not contain file ending
 
+This is an showcase for https://github.com/docker/cli/issues/6539
+
 ## Example
 
 These link point (as of this writing) to the same file:
@@ -385,3 +387,4 @@ Docker version 28.5.0, build 887030f
 #14 DONE 0.1s
 
 ```
+
